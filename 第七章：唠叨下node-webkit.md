@@ -2,7 +2,7 @@
 
   
 而且大家应该都看出来了，整个项目使用的基本都是html+js+css知识。就唯一一次使用node-webkit提供的库。这里：
-```
+```js
 //login.js文件
 
 var gui = require('nw.gui');
