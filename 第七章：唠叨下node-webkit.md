@@ -27,4 +27,12 @@ gui.Window.open("view/main.html?name="+user[0].name, {
 
 其实很多东西node-webkit都有说明，不过很多地方还是要自己一点点的学习积累。  
 
-欢迎大家批评指正，我会虚心接受。
+欢迎大家批评指正，我会虚心接受。  
+
+[第一章：新建项目](https://github.com/Dn9x/A-Webkit/wiki/%E7%AC%AC%E4%B8%80%E7%AB%A0%EF%BC%9A%E6%96%B0%E5%BB%BA%E9%A1%B9%E7%9B%AE)  
+[第二章：数据库建库](https://github.com/Dn9x/A-Webkit/wiki/%E7%AC%AC%E4%BA%8C%E7%AB%A0%EF%BC%9A%E6%95%B0%E6%8D%AE%E5%BA%93%E5%BB%BA%E5%BA%93)  
+[第三章：实现登录](https://github.com/Dn9x/A-Webkit/wiki/%E7%AC%AC%E4%B8%89%E7%AB%A0%EF%BC%9A%E5%AE%9E%E7%8E%B0%E7%99%BB%E5%BD%95)  
+[第四章：添加学生](https://github.com/Dn9x/A-Webkit/wiki/%E7%AC%AC%E5%9B%9B%E7%AB%A0%EF%BC%9A%E6%B7%BB%E5%8A%A0%E5%AD%A6%E7%94%9F)  
+[第五章：添加成绩](https://github.com/Dn9x/A-Webkit/wiki/%E7%AC%AC%E4%BA%94%E7%AB%A0%EF%BC%9A%E6%B7%BB%E5%8A%A0%E6%88%90%E7%BB%A9)  
+[第六章：成绩图表](https://github.com/Dn9x/A-Webkit/wiki/%E7%AC%AC%E5%85%AD%E7%AB%A0%EF%BC%9A%E6%88%90%E7%BB%A9%E5%9B%BE%E8%A1%A8)  
+[第七章：唠叨下node webkit](https://github.com/Dn9x/A-Webkit/wiki/%E7%AC%AC%E4%B8%83%E7%AB%A0%EF%BC%9A%E5%94%A0%E5%8F%A8%E4%B8%8Bnode-webkit)  
